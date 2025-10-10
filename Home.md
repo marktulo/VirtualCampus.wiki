@@ -14,3 +14,5 @@ DNS-palvelimet | `10.66.0.2` `10.66.0.3`
 Reititin | `192.168.231.2`
 
 Virtuaalikone toimii `vmnet2`-verkossa, jossa ei ole DNS-palvelua tai DHCP-palvelinta. Verkossa on NAT-palvelin, joka mahdollistaa internetin käyttämisen.
+
+> :warning: VMWaresta pitää valita erikseen verkkokortiksi Custom `vmnet2`, vaikka se on määritelty NAT-verkoksi. NAT-valinta käyttää alkuperäistä `vmnet8`-verkkoa.
