@@ -13,4 +13,4 @@ IP-osoite | `192.168.231.102/24`
 DNS-palvelimet | `10.66.0.2` `10.66.0.3`
 Reititin | `192.168.231.2`
 
-Virtuaalikone toimii `vmnet2`-verkossa, jossa ei ole DNS-palvelua tai DHCP-palvelinta. Verkossa on NAT-palvelin, joka
+Virtuaalikone toimii `vmnet2`-verkossa, jossa ei ole DNS-palvelua tai DHCP-palvelinta. Verkossa on NAT-palvelin, joka mahdollistaa internetin käyttämisen.
