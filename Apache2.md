@@ -1,4 +1,4 @@
-# Apache2-webpalvelimiin
+# Apache2-webpalvelin
 Siirrä Marzipanon viennistä `app-files`-hakemisto virtuaalikoneen käyttäjän kotihakemistoon esim. WinSCP:llä.
 
 Luodaan projektille kansio `/var/www`:hen ja annetaan sille oikeudet. `$USER` muuttuu enteriä painaessa tällä hetkellä käytössä olevan käyttäjän tunnukseksi, joten varmistu, ettet ole roottina:
